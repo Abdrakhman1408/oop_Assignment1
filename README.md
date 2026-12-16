@@ -52,4 +52,4 @@ I had problems with the program logic. I checked the methods and corrected the c
 
 ## 5. AI Usage
 
-ChatGPT was used to understand Java concepts, explain the assignment requirements, and help with code debugging.
+Gemini was used to understand Java concepts, and explain the assignment requirements.
