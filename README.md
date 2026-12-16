@@ -34,7 +34,7 @@ java -cp out PetriTests
 ![Tests Output](docs/screenshots/tests-output.png)
 
 ### UML Class Diagram
-![Class Diagram](docs/classes.png)
+![Class Diagram](docs/screenshots/classes.png)
 
 ## 4. Questions
 
